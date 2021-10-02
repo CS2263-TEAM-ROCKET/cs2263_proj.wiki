@@ -1,4 +1,4 @@
-#### Welcome to Team-Rocket HQ (Charter Page)
+# Welcome to Team-Rocket HQ (Charter Page)
 
 ## Project Summary:
 Create a simulation of the card game Acquire. The goals are to learn how to function as a team of developers and simulate a typical work environment.
