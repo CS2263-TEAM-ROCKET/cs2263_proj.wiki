@@ -8,9 +8,9 @@
 |                                                          | The system should recognize that a new game is being requested and launch game setup in a new window. |
 
 ### Game Setup
-| From the game setup window the user will determine the number of players and if assets are hidden or not. |                                                                                                    |
-|-----------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|
-|                                                                                                           | The system will read the users inputs and initialize a new game based upon the requested settings. |
+| From the game setup window the user will determine the number of players and if assets are hidden or not. |                                                                                                                                  |
+|-----------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------|
+|                                                                                                           | The system will read the users inputs, close the game setup window, and initialize a new game based upon the requested settings. |
 #### Policies
 - There must be at least 2 players
 - There must be at most 4 players
@@ -33,6 +33,10 @@
 - The order should be consistent throughout the entire game
 
 ### Play a Tile
+| At the start of a player's turn they will be able to place one of their tiles on the gameboard                  |                                                                                                                                                                                                                                                               |
+|-----------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|                                                                                                                 | The system will determine if the players move is valid and either place the tile and move to the next phase or return an error and have  the player select a new tile.  (optimally players won't be able to select invalid tiles. They should be greyed out.) |
+| The player can end this phase at any time with an end phase button which also serves to confirm tile placement. |                                                                                                                                                                                                                                                               |
 #### Policies
 - This is the first part of each turn
 - A tile is only allowed on its corresponding board space
@@ -63,6 +67,10 @@
       - Tiles that are unplayable in this way can be discarded for another tile during the tile drawing phase of the tile owner's turn
 
 ### Buy a Stock
+| During the second phase or "buying" phase players will be able to buy stock in any  active corporations on the board. |                                                                                                              |
+|-----------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|
+|                                                                                                                       | The system will determine if the players is able to purchase the stock and return them their stock if valid. |
+| The player can end this phase at any time with an end phase button.                                                   |                                                                                                              |
 #### Policies
 - This is the second part of each turn
 - Stocks can only be bought from active corporations
@@ -72,6 +80,10 @@
 
 
 ### Draw a new tile
+|                                                                                                                                                                                                                                                 | During the third phase of a players turn they will first get a new tile.                                                                                                        |
+|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| They player will be able to select and trade out any amount of unplayable tile for new random available tiles. They will need to confirm their choice with a button. They can select the button with no tiles selected to pass on tile trading. |                                                                                                                                                                                 |
+|                                                                                                                                                                                                                                                 | The system will process any selected tiles and return the same number of random tiles from the pool of remaining tiles back. Then automatically move the player the next phase. |
 #### Policies
 - This is the third part of every turn
 - Tile selection is random
