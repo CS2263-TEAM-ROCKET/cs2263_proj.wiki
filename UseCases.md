@@ -2,7 +2,10 @@
 *For cs2263 group project*
 
 
-## Game Setup
+## New Game Setup
+| From the main screen a user decides to start a new game. |                                                                                                       |
+|----------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
+|                                                          | The system should recognize that a new game is being requested and launch game setup in a new window. |
 ### Number of players
 #### Policies
 - There must be at least 2 players
@@ -40,12 +43,23 @@
   - When a corporation is formed the creator gets to select a business to place on any one of the corporation's tiles.
   - When a corporation is formed the creator gets one free stock in that business
     - No bonus stock is given if players are already holding all stocks for that business
+- Players with no money still play a tile on their turn (if possible)
 - There can be only 7 coporations in a game.
   - Any tile that would form an 8th corporation is unplayable
     - If a merger would take place then this the tile would be playable if it frees up another corporation marker
 - If a tile is placed and connects two or more corporations a merger begins
   - The largest corporation absorbs those smaller than it
     - If any corporations are the same size the player that started the merger decides which corporation is absorbed
+      - Corporations are absorbed smallest to largest
+    - During a merger all stock in the failing corporaton must be revealed if hidden.
+    - There is a majority pay out to the player with the most stock and a minority pay out to the player with the second most stock in the failing corporation
+      - If there is a tie for majority holder then all bonuses are pooled together and split evenly (rounded up) to all majority holders.
+      - If there is a tie for minority holder (and there is still a minority bonus) then the minority bonus is split evenly (rounded up) to all minority holders
+        - all rounding is up to the next $10x10
+      - Bonus amounts depend on the corporation and the tiles it contained
+      - Bonus amounts are paid out by the banker
+      - After bonuses are paid out then players each get a chance to make an action (hold, sell, or trade) with their remaining stock in the failing corporation starting with the merge maker then continuing in normal turn order for players with stock
+        - Every 2 stock in the failing corporation is worth one stock in the surviving corporation (if any remain)
   - Corporations of 11 or more tiles are "safe" and cannot be absorbed by any other corporations
     - No tiles can be placed if they would connect two "safe" corporations
       - Tiles that are unplayable in this way can be discarded for another tile during the tile drawing phase of the tile owner's turn
@@ -55,11 +69,26 @@
 - This is the second part of each turn
 - Stocks can only be bought from active corporations
 - There is a limit of three purchasable stocks per turn
+  - Players do not have to buy stock on their turn
+  - Stock purchased does not have to all belong to a single corporation
+
 
 ### Draw a new tile
 #### Policies
 - This is the third part of every turn
 - Tile selection is random
+- A player only gets one new tile per turn
+- Any unplayable tiles can be exchanged for a random new tile
+  - If any unplayable tiles are drawn during this exchange the player must wait for their next turn to exchange them again
+
+### Ending the game
+#### Policies
+- At the end of a player's turn they have the option to end the game if either (All active corporations are safe) or (one corporation has 41 or more tiles in play)
+- A player does not have to end the game if they don't want
+- All bonuses are payed out to active corporations after the turn of the player who ended the game.
+  - All stocks are also sold back to the bank at their current prices
+    - Stock in corporations not on the board are worthless
+- The player with the most money wins the game
 
 
 ## Game State
