@@ -2,6 +2,7 @@
 *For cs2263 group project*
 
 
+
 ## New Game
 | From the main screen a user decides to start a new game. |                                                                                                       |
 |----------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
@@ -24,6 +25,7 @@
   - The banker will start each player with $6,000
   - There will be no limit of bank funds
 - All players start with 6 tile "cards"
+
 
 
 ## Game Play
@@ -66,6 +68,7 @@
     - No tiles can be placed if they would connect two "safe" corporations
       - Tiles that are unplayable in this way can be discarded for another tile during the tile drawing phase of the tile owner's turn
 
+
 ### Buy a Stock
 | During the second phase or "buying" phase players will be able to buy stock in any  active corporations on the board. |                                                                                                              |
 |-----------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|
@@ -91,6 +94,7 @@
 - Any unplayable tiles can be exchanged for a random new tile
   - If any unplayable tiles are drawn during this exchange the player must wait for their next turn to exchange them again
 
+
 ### Ending the game
 |                                                                                                             | During the fourth and final the system will determine if the game can be ended. If the conditions are not right this phase is skipped.                                      |
 |-------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -103,6 +107,7 @@
   - All stocks are also sold back to the bank at their current prices
     - Stock in corporations not on the board are worthless
 - The player with the most money wins the game
+
 
 
 ## Game State
