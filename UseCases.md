@@ -2,21 +2,19 @@
 *For cs2263 group project*
 
 
-## New Game Setup
+## New Game
 | From the main screen a user decides to start a new game. |                                                                                                       |
 |----------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
 |                                                          | The system should recognize that a new game is being requested and launch game setup in a new window. |
-### Number of players
+
+### Game Setup
+| From the game setup window the user will determine the number of players and if assets are hidden or not. |                                                                                                    |
+|-----------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|
+|                                                                                                           | The system will read the users inputs and initialize a new game based upon the requested settings. |
 #### Policies
 - There must be at least 2 players
 - There must be at most 4 players
-
-### Who goes first?
-#### Policies
-- This should be random
-
-### Asset Visibility?
-#### Policies
+- The player that goes first will be random
 - Visible assets is strongly recommended and default
 
 ### Start
