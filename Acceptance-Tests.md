@@ -1,5 +1,5 @@
 
-### New Game and Game setup
+## New Game and Game setup
 
 ##### Initial Screen
 
