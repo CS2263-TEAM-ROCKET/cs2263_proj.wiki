@@ -1,6 +1,4 @@
 
-# Acceptance Tests
-
 ### New Game and Game setup
 
 ##### Initial Screen
