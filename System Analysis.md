@@ -138,3 +138,6 @@
 - This should use Gson
 - This should be available on the main screen
 - This should retrieve all player and board information
+
+### Use Case Diagram
+!(C:\Users\Galac\Documents\Assignments\New folder\cs2263_proj.wiki\images/UseCaseDiagram.png "UseCaseDiagram")
