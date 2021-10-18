@@ -140,4 +140,4 @@
 - This should retrieve all player and board information
 
 ### Use Case Diagram
-!(C:\Users\Galac\Documents\Assignments\New folder\cs2263_proj.wiki\images/UseCaseDiagram.png "UseCaseDiagram")
+![alt text](images/UseCaseDiagram.png "UseCaseDiagram")
